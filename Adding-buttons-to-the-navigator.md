@@ -97,6 +97,8 @@ Each screen can contain a single Fab which is displayed at the bottom right corn
 #### Contextual TopBar Menu - Android only
 A contextual menu offers actions that affect a specific item or context frame in the UI. You can provide a context menu for any view, but they are most often used for items in a ListView, GridView, or other view collections in which the user can perform direct actions on each item. (Taken from the [Android documentation](https://developer.android.com/guide/topics/ui/menus.html#context-menu))
 
+#### showing the contextual menu
+
 ```js
 this.props.navigator.showContextualMenu(
   {
@@ -114,6 +116,12 @@ this.props.navigator.showContextualMenu(
   }
 );
 ```
+
+##### Hiding the contextual menu
+```js
+this.props.navigator.dismissContextualMenu();
+```
+
 
 To style the `ContextualMenu`, use the following properties in the screen's `navigatorStyle`:
 ```js
