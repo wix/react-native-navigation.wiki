@@ -59,6 +59,9 @@ Navigation.startTabBasedApp({
 });
 ```
 
+>Listening to tab selected events.
+>In order to listen to `bottomTabSelected` event, set an `onNavigatorEventListener` on screens that are pushed to BottomTab. The event is dispatched to the top most screen pushed to the selected tab's stack.
+
 #### `startSingleScreenApp(params)`
 
 Change your app root into an app based on a single screen (like the iOS Calendar or Settings app). The screen will receive its own navigation stack with a native nav bar
