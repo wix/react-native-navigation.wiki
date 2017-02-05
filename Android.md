@@ -51,3 +51,53 @@ public class MainApplication extends NavigationApplication {
 
 # Splash screen
 Override `getSplashLayout` or `createSplashLayout` in `MainActivity` to provide a splash layout which will be displayed while Js context initialises.
+
+# Collapsing React header - Android only
+A screen can have a header, either an image or a react component, that collapses as the screen is scrolled.
+
+## Collapsing react view
+
+```js
+export default class CollapsingReactViewScreen extends Component {
+static navigatorStyle = {
+    collapsingToolBarComponent: 'example.header',
+    collapsingToolBarComponentHeight: 310,
+    collapsingToolBarCollapsedColor: '#0f2362'
+  };
+}
+```
+
+## Collapsing react view with top tabs
+
+```js
+export default class CollapsingReactViewTopTabsScreen extends Component {
+  static navigatorStyle = {
+    navBarHideOnScroll: false,
+    topBarCollapseOnScroll: true,
+    navBarBackgroundColor: '#0f2362',
+    collapsingToolBarComponent: 'example.header',
+    expendCollapsingToolBarOnTopTabChange: false,
+    collapsingToolBarComponentHeight: 310
+  };
+}
+```
+
+Specify `topTab` in the screen object you use when starting your app:
+
+```js
+Navigation.startSingleScreenApp({
+    screen: {
+    screen: 'example.collapsingReactViewTopTabsScreen',
+    title: 'Collapsing React TopTabs View',
+    topTabs: [
+      {
+        screenId: 'example.ListScreen',
+        icon: require('../img/list.png')
+      },
+      {
+        screenId: 'example.secondTabScreen',
+        icon: require('../img/list.png')
+      }
+    ]
+});
+```
