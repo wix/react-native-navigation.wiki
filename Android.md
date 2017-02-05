@@ -69,6 +69,12 @@ static navigatorStyle = {
 
 ## Collapsing react view with top tabs
 
+**Note:** `example.header` represents a component that's registered as a screen:
+```js
+import Header  from './Header';
+Navigation.registerComponent('example.header', () => Header);
+```
+
 ```js
 export default class CollapsingReactViewTopTabsScreen extends Component {
   static navigatorStyle = {
