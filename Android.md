@@ -46,6 +46,22 @@ public class MainApplication extends NavigationApplication {
 }
 ```
 
+## Adjusting soft input mode
+
+```java
+public class MyApplication extends NavigationApplication {
+    @Override
+    public void onCreate() {
+        registerActivityLifecycleCallbacks(new LifecycleCallbacks() {
+            @Override
+            public void onActivityCreated(Activity activity, Bundle savedInstanceState) {
+                activity.getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
+            }
+        });
+    }
+}
+```
+
 ## Why overriding these methods in `MainActivity` won't work
 `MainActivity` extends `SplashActiviy` which is used to start the react context. Once react is up and running `MainActivity` is **stopped** and another activity takes over to run our app: `NavigationActivity`. Due to this design, there's usually no point in overriding lifecycle callbacks in `MainActivity`.
 
