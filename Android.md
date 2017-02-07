@@ -60,9 +60,9 @@ A screen can have a header, either an image or a react component, that collapses
 ```js
 export default class CollapsingReactViewScreen extends Component {
 static navigatorStyle = {
-    collapsingToolBarComponent: 'example.header',
-    collapsingToolBarComponentHeight: 310,
-    collapsingToolBarCollapsedColor: '#0f2362'
+    navBarHideOnScroll: false,
+    navBarBackgroundColor: '#4dbce9', // This will be the TitleBars color when the react view is hidden and collapsed
+    collapsingToolBarComponent: 'example.header'
   };
 }
 ```
@@ -78,12 +78,11 @@ Navigation.registerComponent('example.header', () => Header);
 ```js
 export default class CollapsingReactViewTopTabsScreen extends Component {
   static navigatorStyle = {
-    navBarHideOnScroll: false,
+    navBarHideOnScroll: false, // false, since we collapse the TopBar and the TitleBar remains visible with the top tabs
     topBarCollapseOnScroll: true,
-    navBarBackgroundColor: '#0f2362',
-    collapsingToolBarComponent: 'example.header',
-    expendCollapsingToolBarOnTopTabChange: false,
-    collapsingToolBarComponentHeight: 310
+    navBarBackgroundColor: '#4dbce9', // This will be the TitleBars color when the react view is hidden and collapsed
+    collapsingToolBarComponent: 'example.header', // id used to register the component
+    expendCollapsingToolBarOnTopTabChange: false // Don't expend the TopBar when selected TopTab changes
   };
 }
 ```
