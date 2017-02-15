@@ -47,7 +47,7 @@ class FirstTabScreen extends Component {
   rightButtons: [{ // buttons for the right side of the nav bar (optional)
     title: 'Edit', // if you want a textual button
     icon: require('../../img/navicon_edit.png'), // if you want an image button
-    id: 'compose', // id of the button which will pass to your press event handler
+    id: 'compose', // id of the button which will pass to your press event handler. See the section bellow for Android specific button ids
     testID: 'e2e_is_awesome', // if you have e2e tests, use this to find your button
     disabled: true, // optional, used to disable the button (appears faded and doesn't interact)
     disableIconTint: true, // optional, by default the image colors are overridden and tinted to navBarButtonColor, set to true to keep the original image colors
@@ -55,6 +55,14 @@ class FirstTabScreen extends Component {
   leftButtons: [] // buttons for the left side of the nav bar (optional)
 }
 ```
+
+##### Android left button
+On Android, only four button types are supported. You can use them by specifying one of the following ids in your left button definition:
+
+* back
+* cancel
+* accept
+* sideMenu
 
 #### Floating Action Button (FAB) - Android only
 Each screen can contain a single Fab which is displayed at the bottom right corner of the screen.
