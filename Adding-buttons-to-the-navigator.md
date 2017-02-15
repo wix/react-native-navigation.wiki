@@ -64,6 +64,8 @@ On Android, only four button types are supported. You can use them by specifying
 * accept
 * sideMenu
 
+> Note: It's currently not possibly to change left button icon on Android.
+
 #### Floating Action Button (FAB) - Android only
 Each screen can contain a single Fab which is displayed at the bottom right corner of the screen.
 
