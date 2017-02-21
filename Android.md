@@ -130,3 +130,6 @@ Navigation.startSingleScreenApp({
     ]
 });
 ```
+
+# Reloading from terminal
+You can easily reload your app from terminal using `adb shell am broadcast -a react.native.RELOAD`. This is particularly useful when debugging on device.
