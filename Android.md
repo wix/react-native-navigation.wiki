@@ -105,9 +105,10 @@ export default class CollapsingReactViewTopTabsScreen extends Component {
   static navigatorStyle = {
     navBarHideOnScroll: false, // false, since we collapse the TopBar and the TitleBar remains visible with the top tabs
     topBarCollapseOnScroll: true,
-    navBarBackgroundColor: '#4dbce9', // This will be the TitleBars color when the react view is hidden and collapsed
+    navBarBackgroundColor: '#4dbce9', // This will be the TitleBar's color when the react view is hidden and collapsed
     collapsingToolBarComponent: 'example.header', // id used to register the component
-    expendCollapsingToolBarOnTopTabChange: false // Don't expend the TopBar when selected TopTab changes
+    expendCollapsingToolBarOnTopTabChange: false, // Don't expend the TopBar when selected TopTab changes
+    collapsingToolBarCollapsedColor: '#4dbce9' // Optional, use this property with navBarTranslucent: true to animate between translucent and solid color title bar color
   };
 }
 ```
