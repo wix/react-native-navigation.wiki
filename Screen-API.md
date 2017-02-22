@@ -120,6 +120,12 @@ this.props.navigator.handleDeepLink({
 });
 ```
 
+> `handleDeepLink` can also be called statically:
+```js
+  import {Navigation} from 'react-native-navigation';
+  Navigation.handleDeepLink(...);
+```
+
 ## setOnNavigatorEvent(callback)
 
 Set a handler for navigator events (like nav button press). This would normally go in your component constructor.
