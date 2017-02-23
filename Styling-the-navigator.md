@@ -42,7 +42,8 @@ export default class StyledScreen extends Component {
   statusBarTextColorSchemeSingleScreen: 'light' // same as statusBarTextColorScheme but does NOT remember across pushes
   collapsingToolBarImage: "http://lorempixel.com/400/200/", // Collapsing Toolbar image. Android only
   collapsingToolBarImage: require('../../img/topbar.jpg'), // Collapsing Toolbar image. Either use a url or require a local image. Android only
-  collapsingToolBarCollapsedColor: '#0f2362' // Collapsing Toolbar scrim color. Android only
+  collapsingToolBarCollapsedColor: '#0f2362', // Collapsing Toolbar scrim color. Android only
+  navBarSubtitleColor: 'red' // subtitle color
 }
 ```
 
