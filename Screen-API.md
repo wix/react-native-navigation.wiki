@@ -213,7 +213,7 @@ this.props.navigator.toggleNavBar({
 ```
 
 # Screen Visibility
-Listen to screen visibility events by setting an [onNavigatorEvent handler](link):
+Listen to screen visibility events in onNavigatorEvent handler:
 
 ```js
 export default class ExampleScreen extends Component {
