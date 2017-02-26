@@ -211,3 +211,27 @@ this.props.navigator.toggleNavBar({
   animated: true // does the toggle have transition animation or does it happen immediately (optional). By default animated: true
 });
 ```
+
+# Screen Visibility
+Listen to screen visibility events by setting an [onNavigatorEvent handler](link):
+
+```js
+export default class ExampleScreen extends Component {
+  constructor(props) {
+    super(props);
+    this.props.navigator.setOnNavigatorEvent(this.onNavigatorEvent.bind(this));
+  }
+  onNavigatorEvent(event) {
+    switch(event.id) {
+      case 'willAppear':
+	     break;
+      case 'didAppear':
+        break;
+      case 'willDisappear':
+        break;
+      case 'didDisappear':
+        break;
+    }
+  }
+}
+```
