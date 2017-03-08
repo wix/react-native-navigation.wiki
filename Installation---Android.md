@@ -49,6 +49,7 @@ The following instructions are for the `next` version `2.0.0-experimental.x`, wh
 
 	```java
 	import com.reactnativenavigation.NavigationApplication;
+        import android.support.annotation.Nullable;
 	
 	public class MyApplication extends NavigationApplication {
  
