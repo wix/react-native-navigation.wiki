@@ -1,12 +1,11 @@
 ### Important
 The following instructions are for the `next` version `2.0.0-experimental.x`, which supports react-native `0.40.0`. To use it specify `"react-native-navigation": "next"` in your package.json dependencies. Bear in mind, as the name of the version suggests - this version is experimental and under heavy development. 
 
-The `latest` (stable) version of this framework is `1.x.x` which supports react-native `0.25.1`. It's installation instructions are [here](https://github.com/wix/react-native-navigation/blob/v1.x.x/README.md#installation---android). To use it specify `"react-native-navigation": "latest"` in your package.json dependencies.
+> The `latest` (stable) version of this framework is `1.x.x` which supports react-native `0.25.1`. It's installation instructions are [here](https://github.com/wix/react-native-navigation/blob/v1.x.x/README.md#installation---android). To use it specify `"react-native-navigation": "latest"` in your package.json dependencies.
+
 ----
 
 * Make sure you are using react-native version 0.40.0 or above
-
- >Note: Android adaptation is still under active development therfore the API might break from time to time. 
  
 1.  Add the following to your `settings.gradle` file located in the `android` folder:
 
