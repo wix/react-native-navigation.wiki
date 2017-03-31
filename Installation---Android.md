@@ -56,7 +56,6 @@ The following instructions are for the `next` version `2.0.0-experimental.x`, wh
 			return BuildConfig.DEBUG;
 		}
 
-	    @NonNull
 	    @Override
 	    public List<ReactPackage> createAdditionalReactPackages() {
 		    // Add the packages you require here.
