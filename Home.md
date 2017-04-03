@@ -1,4 +1,5 @@
 # React Native Navigation
+[Documentation](wix.github.io/react-native-navigation)
 
 ## Why use this package
 
